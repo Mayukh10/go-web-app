@@ -9,7 +9,7 @@ on:
       - 'k8s/**'
 
 env:
-  IMAGE: mayukh10/go-web-app
+  IMAGE: mayukh1/go-web-app
 
 jobs:
   build:
