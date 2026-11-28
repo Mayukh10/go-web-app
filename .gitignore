@@ -17,6 +17,11 @@
 # Dependency directories (remove the comment below to include it)
 # vendor/
 
+# Local tool downloads
+eksctl*.zip
+eksctl*.tar.gz
+eksctl-old/
+
 # Go workspace file
 go.work
 go.work.sum
