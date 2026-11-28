@@ -8,7 +8,7 @@ image:
   repository: mayukh1/go-web-app
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
-  tag: "v1"
+  tag: "69a33acbe12586ecf934abc5cfda5fd2b6750834"
 
 ingress:
   enabled: false
